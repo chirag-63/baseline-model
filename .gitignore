@@ -1,0 +1,11 @@
+# Dependencies
+venv/
+src/__pycache__/
+
+# IDE
+.vscode/
+
+# Models and results
+*.pkl
+models/
+results/
